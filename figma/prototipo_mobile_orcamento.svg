@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1400" viewBox="0 0 390 1400">
+<rect width="390" height="1400" fill="#f8f5f4"/>
+<rect width="390" height="70" fill="#94465a"/>
+<text x="20" y="42" font-size="20" fill="white" font-family="Arial" font-weight="bold">Minha Lista</text>
+
+<text x="20" y="110" font-size="28" font-family="Arial" font-weight="bold" fill="#6f2e42">Lista de Tarefas</text>
+<text x="20" y="135" font-size="12" font-family="Arial" fill="#7b6b70">Adicione tarefas e gere seu orçamento.</text>
+
+<rect x="15" y="160" width="360" height="250" rx="12" fill="white" stroke="#eadfe1"/>
+<text x="30" y="195" font-size="20" font-family="Arial" font-weight="bold" fill="#6f2e42">Nova Tarefa</text>
+
+<text x="30" y="225" font-size="12">Nome da tarefa</text>
+<rect x="30" y="235" width="320" height="40" rx="6" fill="white" stroke="#e2d3d6"/>
+
+<text x="30" y="295" font-size="12">Horas estimadas</text>
+<rect x="30" y="305" width="320" height="40" rx="6" fill="white" stroke="#e2d3d6"/>
+
+<text x="30" y="365" font-size="12">Custo por hora</text>
+<rect x="30" y="375" width="320" height="40" rx="6" fill="white" stroke="#e2d3d6"/>
+
+<rect x="30" y="430" width="320" height="45" rx="6" fill="#ea7b6b"/>
+<text x="120" y="458" font-size="16" fill="white" font-family="Arial">Adicionar Tarefa</text>
+
+<rect x="15" y="500" width="360" height="320" rx="12" fill="white" stroke="#eadfe1"/>
+<text x="30" y="535" font-size="20" font-weight="bold" fill="#6f2e42" font-family="Arial">Tarefas</text>
+
+<line x1="25" y1="560" x2="365" y2="560" stroke="#eee"/>
+<text x="30" y="590" font-size="14">Criar página inicial</text>
+<text x="30" y="610" font-size="12">5h • R$80/h • R$400</text>
+
+<line x1="25" y1="640" x2="365" y2="640" stroke="#eee"/>
+<text x="30" y="670" font-size="14">Sistema de login</text>
+<text x="30" y="690" font-size="12">8h • R$75/h • R$600</text>
+
+<line x1="25" y1="720" x2="365" y2="720" stroke="#eee"/>
+<text x="30" y="750" font-size="14">Banco de dados</text>
+<text x="30" y="770" font-size="12">10h • R$70/h • R$700</text>
+
+<rect x="60" y="785" width="270" height="40" rx="6" fill="white" stroke="#ea7b6b"/>
+<text x="125" y="810" font-size="15" fill="#d85d50">Gerar Orçamento</text>
+
+<rect x="15" y="850" width="360" height="320" rx="12" fill="white" stroke="#eadfe1"/>
+<text x="30" y="890" font-size="24" font-family="Arial" font-weight="bold" fill="#6f2e42">Orçamento</text>
+
+<text x="30" y="940" font-size="14">Criar página inicial</text>
+<text x="300" y="940" font-size="14">R$400</text>
+
+<text x="30" y="980" font-size="14">Sistema de login</text>
+<text x="300" y="980" font-size="14">R$600</text>
+
+<text x="30" y="1020" font-size="14">Banco de dados</text>
+<text x="300" y="1020" font-size="14">R$700</text>
+
+<rect x="25" y="1070" width="340" height="70" rx="8" fill="#f8e9ea"/>
+<text x="40" y="1100" font-size="16" fill="#b34747" font-weight="bold">CUSTO TOTAL</text>
+<text x="200" y="1110" font-size="28" fill="#b34747" font-weight="bold">R$ 1.700</text>
+
+<rect x="0" y="1330" width="390" height="70" fill="white" stroke="#eee"/>
+<text x="55" y="1370" font-size="14" fill="#94465a">Tarefas</text>
+<text x="170" y="1370" font-size="14" fill="#94465a">Resumo</text>
+<text x="290" y="1370" font-size="14" fill="#94465a">Perfil</text>
+</svg>
